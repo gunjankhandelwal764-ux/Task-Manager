@@ -6,7 +6,7 @@
 }
 
 body {
-    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    background: linear-gradient(135deg, #4c0696, #0d2e66);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -37,14 +37,14 @@ h1 {
 #taskInput {
     flex: 1;
     padding: 10px;
-    border: 2px solid #2575fc;
+    border: 2px solid #0b3887;
     border-radius: 6px;
     font-size: 16px;
 }
 
 #addBtn {
     padding: 10px 20px;
-    background: #2575fc;
+    background: #082860;
     color: white;
     border: none;
     border-radius: 6px;
